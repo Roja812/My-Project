@@ -1,0 +1,9 @@
+streamlit
+numpy
+sentence-transformers
+python-dotenv
+groq
+google-generativeai
+openai
+plotly
+nltk
